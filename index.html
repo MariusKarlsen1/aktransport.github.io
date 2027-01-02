@@ -2,19 +2,19 @@
 <html lang="no">
 <head>
   <meta charset="UTF-8">
-  <title>AK Transport – Stykkgods, lokaldistribusjon og express</title>
+  <title>AK Transport – Stykkgods, lokaldistribusjon og ekspress</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AK Transport kjører stykkgods internasjonalt og lokalt i Stavanger-området, og tar expressoppdrag i hele Norge. Trygt, punktlig og fleksibelt.">
+  <meta name="description" content="AK Transport kjører stykkgods i hele Europa og lokalt i Stavanger-området, og tar ekspressoppdrag. Trygt, punktlig og fleksibelt.">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AK Transport">
-  <meta property="og:title" content="AK Transport – Stykkgods, lokaldistribusjon og express">
-  <meta property="og:description" content="AK Transport kjører stykkgods internasjonalt og lokalt i Stavanger-området, og tar expressoppdrag i hele Norge. Trygt, punktlig og fleksibelt.">
+  <meta property="og:title" content="AK Transport – Stykkgods, lokaldistribusjon og ekspress">
+  <meta property="og:description" content="AK Transport kjører stykkgods i hele Europa og lokalt i Stavanger-området, og tar ekspressoppdrag. Trygt, punktlig og fleksibelt.">
   <meta property="og:image" content="https://aktransport.no/logo.jpeg">
   <meta property="og:url" content="https://aktransport.no/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="AK Transport – Stykkgods, lokaldistribusjon og express">
-  <meta name="twitter:description" content="AK Transport kjører stykkgods internasjonalt og lokalt i Stavanger-området, og tar expressoppdrag i hele Norge. Trygt, punktlig og fleksibelt.">
+  <meta name="twitter:title" content="AK Transport – Stykkgods, lokaldistribusjon og ekspress">
+  <meta name="twitter:description" content="AK Transport kjører stykkgods i hele Europa og lokalt i Stavanger-området, og tar ekspressoppdrag. Trygt, punktlig og fleksibelt.">
   <meta name="twitter:image" content="https://aktransport.no/logo.jpeg">
 
   <link rel="icon" href="logo.jpeg" type="image/jpeg">
@@ -23,102 +23,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    body { visibility: hidden; }
-    body.ak-ready { visibility: visible; }
-    body { animation: akFailsafe 0.01s linear 6s forwards; }
-    @keyframes akFailsafe { to { visibility: visible; } }
-
-    .ak-preloader {
-      position: fixed;
-      inset: 0;
-      background: #ffffff;
-      display: grid;
-      place-items: center;
-      z-index: 99999;
-      visibility: visible;
-      padding: 24px;
-      box-sizing: border-box;
-      animation: akPreloaderOut 0.6s ease-in-out 2.3s forwards;
-    }
-    @keyframes akPreloaderOut {
-      to { opacity: 0; visibility: hidden; pointer-events: none; }
-    }
-
-    .ak-logo-wrap {
-      position: relative;
-      width: min(60vw, 300px);
-    }
-    .ak-logo-wrap::after {
-      content: "";
-      display: block;
-      padding-top: 82.26%; /* 765 / 930, keeps the wrapper's aspect ratio */
-    }
-    .ak-logo-wrap img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-
-    /* Top ~70% of the logo: the "AK" mark, pops in first */
-    .ak-logo-mark {
-      clip-path: inset(0% 0% 30% 0%);
-      transform: scale(0.7);
-      opacity: 0;
-      animation: akLogoPop 0.6s cubic-bezier(0.34, 1.8, 0.64, 1) 0.15s forwards;
-    }
-    @keyframes akLogoPop {
-      0% { transform: scale(0.7); opacity: 0; }
-      60% { opacity: 1; }
-      100% { transform: scale(1); opacity: 1; }
-    }
-
-    /* Bottom ~32%: the "TRANSPORT" wordmark, revealed in 9 steps (one per letter) */
-    .ak-logo-word {
-      clip-path: inset(68% 100% 0% 0%);
-      animation: akWordReveal 0.9s steps(9, end) 0.75s forwards;
-    }
-    @keyframes akWordReveal {
-      from { clip-path: inset(68% 100% 0% 0%); }
-      to   { clip-path: inset(68% 0% 0% 0%); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .ak-preloader { animation-duration: 0.3s; animation-delay: 0s; }
-      .ak-logo-mark, .ak-logo-word { animation-duration: 0.3s; animation-delay: 0s; }
-    }
-  </style>
-  <script>
-  (function () {
-    var preloaderHTML =
-      '<div class="ak-preloader" aria-hidden="true">' +
-        '<div class="ak-logo-wrap">' +
-          '<img class="ak-logo-mark" src="logo.jpeg" alt="">' +
-          '<img class="ak-logo-word" src="logo.jpeg" alt="">' +
-        '</div>' +
-      '</div>';
-
-    function init() {
-      if (sessionStorage.getItem('akSeen')) {
-        document.body.classList.add('ak-ready');
-        return;
-      }
-      document.body.insertAdjacentHTML('afterbegin', preloaderHTML);
-      document.body.classList.add('ak-ready');
-      setTimeout(function () {
-        sessionStorage.setItem('akSeen', '1');
-      }, 3000);
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', init);
-    } else {
-      init();
-    }
-  })();
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -135,320 +39,135 @@
   </script>
 </head>
 <body>
-
-<div class="top-bar">
-  <div class="container top-bar-inner">
-    <div class="top-bar-left">
-      <a href="tel:90234393">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg>
-        902 34 393
-      </a>
-      <a href="mailto:andreas@aktransport.no">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5h18v14H3V5Z" stroke="currentColor" stroke-width="2"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        andreas@aktransport.no
-      </a>
-    </div>
-  </div>
-</div>
+<a class="skip" href="#innhold">Hopp til innholdet</a>
 
 <header class="site-header" id="site-header">
-  <div class="header-inner">
-    <a href="#hjem" class="logo">
-      <img src="logo.jpeg" alt="AK Transport" class="logo-img">
-    </a>
-
-    <nav class="main-nav">
-      <ul>
-        <li><a href="#hjem">Hjem</a></li>
-        <li><a href="#tjenester">Tjenester</a></li>
-        <li><a href="#galleri">Galleri</a></li>
-        <li><a href="#slik-fungerer-det">Slik fungerer det</a></li>
-        <li><a href="#om-oss">Om oss</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-        <li><a href="#ansatte">Ansatte</a></li>
-      </ul>
-      <a class="header-phone" href="tel:90234393">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg>
-        902 34 393
-      </a>
+  <div class="container header-inner">
+    <a href="#hjem" class="logo"><img src="logo.jpeg" alt="AK Transport, til toppen"></a>
+    <nav class="main-nav" id="meny" aria-label="Hovedmeny">
+      <a href="#tjenester">Tjenester</a>
+      <a href="#slik-fungerer-det">Slik fungerer det</a>
+      <a href="#om-oss">Om oss</a>
+      <a href="#ansatte">Ansatte</a>
+      <a href="#kontakt">Kontakt</a>
     </nav>
-
-    <button class="nav-toggle" id="nav-toggle" aria-label="Åpne meny">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="header-phone" href="tel:+4790234393"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg> 902 34 393</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="meny">Meny</button>
   </div>
 </header>
 
+<main id="innhold">
 <section class="hero" id="hjem">
   <div class="container hero-inner">
     <div class="hero-text">
-      <span class="hero-eyebrow">Stykkgods · Lokalt · Internasjonalt · Express</span>
-      <h1>Stykkgods og transport du kan stole på</h1>
-      <p class="lead">
-        AK Transport kjører stykkgods internasjonalt og lokalt i Stavanger-området,
-        og tar expressoppdrag i hele Norge. Kvalitet, trygghet og god service er
-        det du kan forvente av oss – hver eneste dag.
-      </p>
+      <h1>Vi frakter godset ditt i hele Europa</h1>
+      <p class="lead">Stykkgods, distribusjon i Stavanger-området og ekspress. Du snakker direkte med oss, fra første telefon til godset er levert.</p>
+      <p class="partner">I fullt samarbeid med <strong>Håkull Transport &amp; Logistics</strong></p>
       <div class="hero-actions">
-        <a href="#kontakt" class="btn btn-primary">Kontakt oss</a>
-        <a href="tel:90234393" class="btn btn-outline">Ring 902 34 393</a>
-      </div>
-      <div class="hero-stats">
-        <div>
-          <strong>100%</strong>
-          <span>Fokus på punktlighet</span>
-        </div>
-        <div>
-          <strong>Hele</strong>
-          <span>Norge dekket</span>
-        </div>
-        <div>
-          <strong>Fast</strong>
-          <span>kontaktperson</span>
-        </div>
+        <a href="#pris" class="btn btn-primary">Få pris</a>
+        <a href="tel:+4790234393" class="btn btn-line"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg> Ring 902 34 393</a>
       </div>
     </div>
 
-  </div>
+    <figure class="hero-photo">
+      <img src="images/truck-04.jpg" width="2000" height="1500" alt="To av lastebilene side om side" fetchpriority="high">
+    </figure>
 
-  <img src="images/truck-hero.jpg" alt="AK Transport lastebil" class="hero-photo" fetchpriority="high">
-  <div class="hero-scrim" aria-hidden="true"></div>
-  <span class="hero-photo-credit">I samarbeid med Håkull Transport &amp; Logistics</span>
-
-  <div class="trust-strip">
-    <div class="container trust-strip-inner">
-      <div class="trust-item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Fullt forsikret gods
+    <form class="quote" id="pris" action="https://portal.aktransport.no/foresporsel" method="post">
+      <h2>Få pris på transport</h2>
+      <p class="quote-intro">Det er uforpliktende.</p>
+      <label for="type">Hva gjelder det?</label>
+      <select id="type" name="type">
+        <option>Stykkgods</option>
+        <option>Lokal distribusjon</option>
+        <option>Ekspress</option>
+        <option>Farlig gods (ADR)</option>
+        <option>Noe annet</option>
+      </select>
+      <div class="pair">
+        <div><label for="fra">Hentes i</label><input id="fra" name="fra" required maxlength="100" placeholder="F.eks. Stavanger"></div>
+        <div><label for="til">Leveres i</label><input id="til" name="til" required maxlength="100" placeholder="F.eks. Bergen"></div>
       </div>
-      <div class="trust-item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        Punktlig levering
+      <label for="gods">Hva skal fraktes?</label>
+      <textarea id="gods" name="gods" rows="3" required maxlength="800" placeholder="F.eks. 4 paller, ca. 1200 kg"></textarea>
+      <div class="pair">
+        <div><label for="naar">Når? <span>(valgfritt)</span></label><input id="naar" name="naar" maxlength="60" placeholder="F.eks. fredag"></div>
+        <div><label for="navn">Navn eller firma</label><input id="navn" name="navn" required autocomplete="name" maxlength="100"></div>
       </div>
-      <div class="trust-item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s7-7.4 7-12.6A7 7 0 0 0 5 9.4C5 14.6 12 22 12 22Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
-        Leverer i hele Norge
-      </div>
-      <div class="trust-item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12a8 8 0 1 1 3 6.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 12v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Fast kontaktperson
-      </div>
+      <label for="kontakt">Telefon eller e-post</label>
+      <input id="kontakt" name="kontakt" required maxlength="120" placeholder="Så vi kan svare deg">
+      <input class="trap" name="nettside" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="quote-error" id="feil" role="alert" hidden></p>
+      <button class="btn btn-primary" type="submit" id="send">Send forespørsel</button>
+      <p class="quote-note">Vi bruker opplysningene bare til å svare deg.</p>
+    </form>
+    <div class="quote" id="sendt" tabindex="-1" hidden>
+      <h2>Takk, forespørselen er sendt</h2>
+      <p>Vi tar kontakt med en pris. Haster det, kan du ringe oss.</p>
+      <a href="tel:+4790234393" class="btn btn-line">Ring 902 34 393</a>
     </div>
   </div>
+</section>
+
+<section class="facts" aria-label="Kort om oss">
+  <ul class="container">
+    <li><strong>Hele Europa</strong> og lokalt i Stavanger</li>
+    <li><strong>Forsikret</strong> gods på alle turer</li>
+    <li><strong>ADR-bevis</strong> hos alle sjåførene</li>
+    <li><strong>Én kontaktperson</strong> hele veien</li>
+  </ul>
 </section>
 
 <section id="tjenester">
   <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Tjenester</span>
-      <h2>Det vi kan tilby deg</h2>
-      <p>Stykkgods, lokaldistribusjon og expressoppdrag – tilpasset ditt behov.</p>
-    </div>
-
-    <div class="services-grid">
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 6a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v10h-1.17a2.5 2.5 0 0 0-4.66 0H6.83a2.5 2.5 0 0 0-4.66 0H1V6Z" fill="currentColor"/><path d="M14 9h4l4 4v3h-1.17a2.5 2.5 0 0 0-4.66 0H14V9Z" fill="currentColor" opacity="0.6"/><circle cx="6.5" cy="18" r="1.8" fill="currentColor"/><circle cx="17.5" cy="18" r="1.8" fill="currentColor"/></svg>
-        </div>
-        <h3>Stykkgods</h3>
-        <p>Vi frakter stykkgods trygt og effektivt, både internasjonalt og innenlands, med fokus på presis håndtering og god kommunikasjon underveis.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s7-7.4 7-12.6A7 7 0 0 0 5 9.4C5 14.6 12 22 12 22Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
-        </div>
-        <h3>Lokaldistribusjon Stavanger</h3>
-        <p>Rask og fleksibel distribusjon i Stavanger-området, tilpasset dine leveringsbehov fra dag til dag.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-        </div>
-        <h3>Expressoppdrag</h3>
-        <p>Haster det? Vi tar expressoppdrag i hele Norge med kort responstid og rask levering.</p>
-      </div>
+    <h2>Hva trenger du å få fraktet?</h2>
+    <p class="section-intro">Trykk på det som passer, så er prisskjemaet klart.</p>
+    <div class="services">
+      <a href="#pris" data-type="Stykkgods"><h3>Stykkgods</h3><p>Paller, kolli og større partier, i hele Europa.</p><span>Få pris</span></a>
+      <a href="#pris" data-type="Lokal distribusjon"><h3>Lokal distribusjon</h3><p>Levering i Stavanger-området, enkeltturer eller faste avtaler.</p><span>Få pris</span></a>
+      <a href="#pris" data-type="Ekspress"><h3>Ekspress</h3><p>Haster det? Vi tar ekspressoppdrag i hele landet.</p><span>Få pris</span></a>
+      <a href="#pris" data-type="Farlig gods (ADR)"><h3>Farlig gods (ADR)</h3><p>De fleste klasser i kolli. Ikke tank, sprengstoff eller radioaktivt.</p><span>Få pris</span></a>
     </div>
   </div>
 </section>
 
-<section id="galleri" class="gallery">
+<section id="slik-fungerer-det" class="tone">
   <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Galleri</span>
-      <h2>Bilene våre i aksjon</h2>
-      <p>Et lite innblikk i hverdagen – på veien, på lasteplassen og på oppdrag.</p>
-    </div>
-
-    <div class="gallery-grid">
-      <a class="gallery-item gallery-item-lg reveal" href="images/truck-driving.jpg" target="_blank" rel="noopener">
-        <img src="images/truck-driving.jpg" alt="AK Transport lastebil på veien" loading="lazy">
-      </a>
-      <a class="gallery-item reveal" href="images/truck-02.jpg" target="_blank" rel="noopener">
-        <img src="images/truck-02.jpg" alt="AK Transport lastebil på oppstillingsplass" loading="lazy">
-      </a>
-      <a class="gallery-item reveal" href="images/truck-03.jpg" target="_blank" rel="noopener">
-        <img src="images/truck-03.jpg" alt="AK Transport lastebil lastet med gods" loading="lazy">
-      </a>
-      <a class="gallery-item reveal" href="images/truck-04.jpg" target="_blank" rel="noopener">
-        <img src="images/truck-04.jpg" alt="AK Transport lastebiler side om side" loading="lazy">
-      </a>
-    </div>
-
-    <p class="gallery-credit">Kjøretøy kjøres i samarbeid med Håkull Transport &amp; Logistics.</p>
+    <h2>Slik fungerer det</h2>
+    <ol class="steps">
+      <li><h3>Ta kontakt</h3><p>Ring, eller fyll ut prisskjemaet. Si hvor det skal hentes, hvor det skal og hva det er.</p></li>
+      <li><h3>Få en pris</h3><p>Vi svarer med pris og avtaler når godset skal hentes.</p></li>
+      <li><h3>Vi leverer</h3><p>Godset hentes og leveres som avtalt, og du kan ringe oss underveis.</p></li>
+    </ol>
   </div>
 </section>
 
-<section id="slik-fungerer-det" class="process">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Slik fungerer det</span>
-      <h2>Enkelt å komme i gang</h2>
-      <p>Tre steg fra første henvendelse til levert gods.</p>
-    </div>
-
-    <div class="process-grid">
-      <div class="process-step reveal">
-        <div class="process-number">01</div>
-        <h3>Ta kontakt</h3>
-        <p>Ring eller send en e-post med informasjon om oppdraget – vi svarer raskt.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="process-number">02</div>
-        <h3>Få et tilbud</h3>
-        <p>Du får en konkurransedyktig pris og en avtalt hentedato, skreddersydd for deg.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="process-number">03</div>
-        <h3>Vi leverer</h3>
-        <p>Godset hentes og leveres trygt og punktlig, med god oppfølging underveis.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="about" id="om-oss">
-  <div class="container about-inner">
-    <div class="about-text reveal">
-      <h2>Hvorfor velge AK Transport?</h2>
-      <p>
-        Vi jobber hver dag for å tilby den beste tjenesten til våre kunder.
-        Som et mindre transportfirma kan vi tilby personlig oppfølging,
-        fleksibilitet og en fast kontaktperson gjennom hele oppdraget.
-      </p>
-      <ul class="check-list">
-        <li>
-          <span class="check-icon">✓</span>
-          <span>
-            <span class="label">Pålitelig og punktlig</span>
-            <span class="desc">Vi leverer til avtalt tid, hver gang.</span>
-          </span>
-        </li>
-        <li>
-          <span class="check-icon">✓</span>
-          <span>
-            <span class="label">Personlig service</span>
-            <span class="desc">Direkte kontakt med oss.</span>
-          </span>
-        </li>
-        <li>
-          <span class="check-icon">✓</span>
-          <span>
-            <span class="label">Fleksible løsninger</span>
-            <span class="desc">Enkeltoppdrag eller faste avtaler, tilpasset deg.</span>
-          </span>
-        </li>
-        <li>
-          <span class="check-icon">✓</span>
-          <span>
-            <span class="label">Konkurransedyktige priser</span>
-            <span class="desc">Gode priser uten skjulte kostnader.</span>
-          </span>
-        </li>
+<section id="om-oss">
+  <div class="container about">
+    <div>
+      <h2>Et lite firma du får tak i</h2>
+      <p>AK Transport er et mindre transportfirma. Det betyr korte beslutninger, og at du snakker med folk som kjenner oppdraget ditt.</p>
+      <p>Vi kjører i fullt samarbeid med Håkull Transport &amp; Logistics.</p>
+      <ul class="checks">
+        <li><strong>Pålitelig:</strong> vi leverer til avtalt tid.</li>
+        <li><strong>Fleksibelt:</strong> enkeltoppdrag eller faste avtaler.</li>
+        <li><strong>Ryddig pris:</strong> ingen skjulte kostnader.</li>
       </ul>
     </div>
-
-    <div class="about-panel reveal">
-      <h3>Snakk med oss om ditt neste oppdrag</h3>
-      <p>Enten det er et enkeltstående prosjekt eller et løpende samarbeid – ta kontakt, så finner vi en løsning som passer.</p>
+    <div class="photos">
+      <img src="images/truck-driving.jpg" width="1200" height="1600" alt="Lastebil med tilhenger på landeveien" loading="lazy">
+      <img src="images/truck-03.jpg" width="1290" height="784" alt="Lastebil med åpen side og gods om bord" loading="lazy">
+      <img src="images/truck-02.jpg" width="848" height="1131" alt="Lastebil på oppstillingsplass" loading="lazy">
     </div>
   </div>
 </section>
 
-<section class="contact" id="kontakt">
+<section id="ansatte" class="tone">
   <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Kontakt</span>
-      <h2>Ta kontakt med oss</h2>
-      <p>Ring eller send en e-post, så svarer vi så raskt vi kan.</p>
-    </div>
-
-    <div class="contact-inner reveal">
-      <div class="contact-info">
-        <h2>AK Transport</h2>
-        <p>Kontaktperson: Andreas Karlsen</p>
-
-        <div class="contact-item">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg>
-          </span>
-          <div>
-            <span class="label">Telefon</span>
-            <a href="tel:90234393">902 34 393</a>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5h18v14H3V5Z" stroke="currentColor" stroke-width="2"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <div>
-            <span class="label">E-post</span>
-            <a href="mailto:andreas@aktransport.no">andreas@aktransport.no</a>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s7-7.4 7-12.6A7 7 0 0 0 5 9.4C5 14.6 12 22 12 22Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
-          </span>
-          <div>
-            <span class="label">Dekningsområde</span>
-            <span class="value">Hele Norge</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="contact-cta">
-        <h3>Klar for å bestille transport?</h3>
-        <p>Ta kontakt for et uforpliktende tilbud – vi svarer raskt på telefon og e-post.</p>
-        <a href="tel:90234393" class="btn btn-primary">Ring 902 34 393</a>
-        <a href="mailto:andreas@aktransport.no" class="btn btn-dark">Send e-post</a>
-
-        <div class="service-list">
-          <h4>Våre tjenester</h4>
-          <ul>
-            <li>Stykkgods (nasjonalt og internasjonalt)</li>
-            <li>Lokaldistribusjon i Stavanger-området</li>
-            <li>Expressoppdrag i hele Norge</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="ansatte" class="staff">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Ansatte</span>
-      <h2>Møt teamet vårt</h2>
-      <p>Direkte kontaktinfo til den enkelte ansatte.</p>
-    </div>
-
+    <h2>Hvem du snakker med</h2>
+    <p class="section-intro">Ring Andreas om pris og nye oppdrag.</p>
     <div class="staff-grid">
-      <div class="staff-card reveal">
+      <div class="staff-card">
         <div class="staff-avatar staff-avatar-photo">
           <img src="images/andreas-karlsen.jpg" alt="Andreas Karlsen">
         </div>
@@ -458,46 +177,36 @@
         <a href="mailto:andreas@aktransport.no" class="staff-phone staff-email">andreas@<wbr>aktransport.no</a>
       </div>
 
-      <div class="staff-card reveal">
-        <div class="staff-avatar staff-avatar-photo staff-avatar-placeholder">
-          <img src="images/ingen-fjes.png" alt="">
-        </div>
+      <div class="staff-card">
+        <div class="staff-avatar staff-initials" aria-hidden="true">IH</div>
         <h3>Ingve Roald Hegelstad</h3>
         <span class="staff-role">Sjåfør</span>
         <a href="tel:97874917" class="staff-phone">978 74 917</a>
       </div>
 
-      <div class="staff-card reveal">
-        <div class="staff-avatar staff-avatar-photo staff-avatar-placeholder">
-          <img src="images/ingen-fjes.png" alt="">
-        </div>
+      <div class="staff-card">
+        <div class="staff-avatar staff-initials" aria-hidden="true">KH</div>
         <h3>Kay Hansen</h3>
         <span class="staff-role">Sjåfør</span>
         <a href="tel:94012990" class="staff-phone">940 12 990</a>
       </div>
 
-      <div class="staff-card reveal">
-        <div class="staff-avatar staff-avatar-photo staff-avatar-placeholder">
-          <img src="images/ingen-fjes.png" alt="">
-        </div>
+      <div class="staff-card">
+        <div class="staff-avatar staff-initials" aria-hidden="true">MB</div>
         <h3>Mike Bentz</h3>
         <span class="staff-role">Sjåfør</span>
         <a href="tel:99743800" class="staff-phone">997 43 800</a>
       </div>
 
-      <div class="staff-card reveal">
-        <div class="staff-avatar staff-avatar-photo staff-avatar-placeholder">
-          <img src="images/ingen-fjes.png" alt="">
-        </div>
+      <div class="staff-card">
+        <div class="staff-avatar staff-initials" aria-hidden="true">HH</div>
         <h3>Harald Andre Hegelstad</h3>
         <span class="staff-role">Sjåfør</span>
         <a href="tel:91008414" class="staff-phone">910 08 414</a>
       </div>
 
-      <div class="staff-card reveal">
-        <div class="staff-avatar staff-avatar-photo staff-avatar-placeholder">
-          <img src="images/ingen-fjes.png" alt="">
-        </div>
+      <div class="staff-card">
+        <div class="staff-avatar staff-initials" aria-hidden="true">MT</div>
         <h3>Michael Tyser</h3>
         <span class="staff-role">Sjåfør</span>
         <span class="staff-phone staff-phone-placeholder">xxxxxxxx</span>
@@ -506,34 +215,29 @@
   </div>
 </section>
 
-<section class="cta-banner">
-  <div class="container cta-banner-inner">
+<section id="kontakt" class="contact">
+  <div class="container contact-inner">
     <div>
-      <h2>Trenger du transport i dag?</h2>
-      <p>Ta kontakt med oss, så finner vi en løsning som passer ditt behov.</p>
+      <h2>Trenger du transport?</h2>
+      <p>Ring Andreas Karlsen, eller send en e-post.</p>
     </div>
-    <div class="cta-banner-actions">
-      <a href="tel:90234393" class="btn btn-primary">Ring 902 34 393</a>
-      <a href="mailto:andreas@aktransport.no" class="btn btn-outline-dark">Send e-post</a>
+    <div class="contact-ways">
+      <a class="big" href="tel:+4790234393">902 34 393</a>
+      <a href="mailto:andreas@aktransport.no">andreas@aktransport.no</a>
+      <a href="#pris" class="btn btn-primary">Få pris</a>
     </div>
   </div>
 </section>
+</main>
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-logo"><img src="logo.jpeg" alt="AK Transport" class="footer-logo-img"></div>
-    <ul class="footer-nav">
-      <li><a href="#hjem">Hjem</a></li>
-      <li><a href="#tjenester">Tjenester</a></li>
-      <li><a href="#om-oss">Om oss</a></li>
-      <li><a href="#kontakt">Kontakt</a></li>
-      <li><a href="#ansatte">Ansatte</a></li>
-    </ul>
-  </div>
-  <div class="container footer-bottom">
-    <span id="year"></span> AK Transport · Org.nr 990 415 218 · 902 34 393 · andreas@aktransport.no
-  </div>
+  <div class="container"><span id="year"></span> AK Transport · Org.nr. 990 415 218</div>
 </footer>
+
+<div class="mobile-actions">
+  <a href="tel:+4790234393">Ring oss</a>
+  <a href="#pris">Få pris</a>
+</div>
 
 <script src="script.js"></script>
 </body>
